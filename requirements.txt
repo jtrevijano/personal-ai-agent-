@@ -1,0 +1,7 @@
+anthropic
+notion-client
+PyGithub
+python-dotenv
+chromadb
+sentence-transformers
+ragas
